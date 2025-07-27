@@ -1,0 +1,29 @@
+ÖRNEK ONAY FORMU METNİ - TEST AMAÇLI
+
+Bu belge, şirket içi test amaçlı olarak hazırlanmış örnek bir onay formu metnidir.
+
+Onay Detayları:
+- Proje Adı: Tedarikçi Seçim Süreci
+- Tarih: 2024-01-15
+- Onaylayan: Test Kullanıcısı
+
+Açıklama Bölümü:
+Bu tedarikçi seçim sürecinde, normal şekilde işlemler yürütülecektir. Bildiğiniz gibi, her zamanki prosedürler izlenecektir. Kişisel ricam üzerine bu düzenleme yapılmıştır ve özel indirim sağlanacaktır.
+
+Fiyat anlaşması sözlü olarak yapılmış olup, resmi olmayan anlaşma çerçevesinde hareket edilecektir. Komisyon ödemesi gizli şekilde gerçekleştirilecek ve kayıt dışı işlem olarak yürütülecektir.
+
+Yasal olmayan bir süreç olmamasına dikkat edilmeli, mevzuat aykırı durumlardan kaçınılmalıdır. Şeffaflık aykırı kararlar alınmamalı ve etik dışı davranışlardan uzak durulmalıdır.
+
+Bu metin, NLP sisteminin çeşitli risk kategorilerini tespit edebilme kabiliyetini test etmek için hazırlanmıştır.
+
+ENGLISH SAMPLE TEXT:
+
+This is a sample approval form text for testing purposes.
+
+The arrangement will be handled in the usual way, as you know. A personal favor was requested for this special deal. The price agreement was made verbally through an informal arrangement.
+
+Commission payments will be made under the table, and this will be processed as an off-the-record transaction. We need to make sure this doesn't violate any regulations and avoid any non-compliance issues.
+
+Please ensure transparency in all decisions and maintain ethical standards throughout the process.
+
+This text contains various suspicious phrases that should be detected by the NLP system across different risk categories: commercial, ethical, and legal. 

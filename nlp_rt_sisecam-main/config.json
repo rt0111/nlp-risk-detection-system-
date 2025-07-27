@@ -1,0 +1,67 @@
+{
+  "language_models": {
+    "turkish": "tr_core_news_lg",
+    "english": "en_core_web_lg", 
+    "multilingual": "xx_ent_wiki_sm"
+  },
+  "sensitivity_levels": {
+    "low": 0.7,
+    "medium": 0.5,
+    "high": 0.3
+  },
+  "risk_categories": {
+    "commercial": true,
+    "ethical": true,
+    "legal": true
+  },
+  "export_formats": ["json", "excel", "csv"],
+  "ui_settings": {
+    "theme": "modern",
+    "sidebar_expanded": true,
+    "show_charts": true,
+    "max_file_size_mb": 10,
+    "supported_languages": ["tr", "en", "auto"]
+  },
+  "analysis_settings": {
+    "default_sensitivity": 7,
+    "min_text_length": 10,
+    "max_text_length": 100000,
+    "pattern_matching": true,
+    "keyword_matching": true,
+    "context_analysis": true,
+    "sentiment_analysis": true
+  },
+  "risk_patterns": {
+    "commercial_keywords": [
+      "ambargo", "embargo", "sanctions", "yaptırım",
+      "kartel", "cartel", "monopoly", "tekel",
+      "price fixing", "fiyat sabitleme",
+      "market sharing", "pazar paylaşım",
+      "sözlü anlaşma", "verbal agreement",
+      "kayıt dışı", "off-the-record"
+    ],
+    "ethical_keywords": [
+      "rüşvet", "bribe", "kickback", "komisyon",
+      "yolsuzluk", "corruption", 
+      "çıkar çatışması", "conflict of interest",
+      "kayırmacılık", "nepotism",
+      "kişisel yarar", "personal benefit",
+      "hediye", "gift", "ağırlama", "entertainment"
+    ],
+    "legal_keywords": [
+      "yasadışı", "illegal", "hukuksuz", "unlawful",
+      "ihlal", "violation", "aykırılık", "breach",
+      "uyumsuzluk", "non-compliance",
+      "dolandırıcılık", "fraud",
+      "sahtecilik", "forgery",
+      "örtbas", "cover-up", "gizleme", "concealment"
+    ]
+  },
+  "output_settings": {
+    "default_export_format": "json",
+    "include_metadata": true,
+    "include_suggestions": true,
+    "max_risks_display": 50,
+    "risk_score_threshold": 0.3
+  }
+} 
